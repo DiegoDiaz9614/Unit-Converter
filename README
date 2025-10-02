@@ -1,0 +1,39 @@
+# Unit Converter
+
+This is a small web app that converts between different units.
+It was made with **Python (Flask)** for the backend and **Bootstrap** for styling
+
+------------
+
+## Problem it solves
+A lot of times you need to switch numbers between units (like inches to cm or Celsius to Fahrenheit)
+Instead of looking it up online or doing the math by hand this app makes it easy:  
+just type the number pick the conversion, and get the result instantly.
+
+------------
+
+## Features
+- Convert between:
+  - Centimeters - Inches
+  - Kilograms - Pounds
+  - Celsius - Fahrenheit
+  - Minutes - Hours
+- Shows the result right away
+- Keeps a history of your last conversions
+- Swap button to flip the conversion
+
+--------------
+
+## Run
+1. Download the project**  
+   Clone this repo or just download the ZIP and unzip it.
+
+2. Go into the project folder**  
+   ```bash
+   cd unit-converter
+
+3. Install the required packages
+    pip install flask
+
+4. Start the app
+    python app.py
